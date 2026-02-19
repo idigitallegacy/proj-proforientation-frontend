@@ -1,0 +1,62 @@
+.code-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    opacity: 0.4;
+    overflow: hidden;
+    user-select: none;
+    pointer-events: none; /* полезно, чтобы не мешать кликам */
+}
+
+.code-line {
+    position: absolute;
+    font-family: 'Fira Code', 'Courier New', monospace;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.25); /* приглушённый, но видимый белый */
+    white-space: nowrap;
+    animation: floatCode 25s linear infinite;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.2); /* лёгкое свечение */
+    will-change: transform;
+}
+
+/* Убираем псевдоэлемент ::before, он не нужен для всех строк */
+/* или оставляем, но делаем прозрачнее */
+.code-line::before {
+    content: '$ ';
+    color: rgba(16, 185, 129, 0.4); /* приглушённый зелёный */
+    margin-right: 5px;
+}
+
+/* Типы строк с повышенной контрастностью */
+.code-line[data-type="comment"] {
+    color: rgba(156, 163, 175, 0.5) !important; /* серый, полупрозрачный */
+    font-style: italic;
+}
+
+.code-line[data-type="function"] {
+    color: rgba(96, 165, 250, 0.5) !important; /* синий */
+}
+
+.code-line[data-type="variable"] {
+    color: rgba(139, 92, 246, 0.5) !important; /* фиолетовый */
+}
+
+/* Анимация с плавным появлением/исчезанием */
+@keyframes floatCode {
+    0% {
+        transform: translateY(100vh) translateX(0) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: 0.4; /* пик видимости */
+    }
+    90% {
+        opacity: 0.4;
+    }
+    100% {
+        transform: translateY(-100px) translateX(20px);
+        opacity: 0;
+    }
+}

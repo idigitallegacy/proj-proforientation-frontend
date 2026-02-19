@@ -1,0 +1,11 @@
+.cursor {
+    color: #0070d3;
+    font-weight: normal;
+    margin-left: 2px;
+    opacity: 1;
+    transition: opacity ease-in-out 0.2s;
+}
+
+.cursor-hidden {
+    opacity: 0;
+}

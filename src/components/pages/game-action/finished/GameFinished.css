@@ -1,0 +1,106 @@
+.final-screen {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
+
+.final-card {
+    max-width: 600px;
+    width: 100%;
+    background: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 40px;
+    padding: 3rem 2rem;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    color: #f1f5f9;
+    text-align: center;
+}
+
+.final-emoji {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+}
+
+.final-emoji svg {
+    color: #f59e0b;
+}
+
+.final-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 1.5rem;
+    background: linear-gradient(90deg, #60a5fa, #8b5cf6, #ec4899);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.final-message {
+    color: #cbd5e1;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.final-congrats {
+    font-size: 1.5rem;
+    color: #f1f5f9;
+    margin-bottom: 2rem;
+    padding: 1rem;
+    background: rgba(139, 92, 246, 0.1);
+    border-radius: 60px;
+    border: 1px solid #8b5cf6;
+}
+
+.final-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.final-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.8rem 2rem;
+    border-radius: 60px;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.final-button.primary {
+    background: linear-gradient(90deg, #8b5cf6, #ec4899);
+    color: white;
+    box-shadow: 0 8px 20px rgba(139, 92, 246, 0.3);
+}
+
+.final-button.secondary {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid #334155;
+    color: #f1f5f9;
+}
+
+.final-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(139, 92, 246, 0.4);
+}
+
+@media (max-width: 640px) {
+    .final-title {
+        font-size: 2rem;
+    }
+    .final-message {
+        font-size: 1rem;
+    }
+    .final-congrats {
+        font-size: 1.2rem;
+    }
+}
