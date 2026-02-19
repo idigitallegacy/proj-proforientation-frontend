@@ -74,19 +74,13 @@ export const GameProvider: React.FC<{ children: React.ReactNode }> = ({ children
     const register = async (username: string, password: string) => {
         const response = await backendClient.register({username, password});
 
-        setCookie('token', response.token, {
-            secure: true,
-            sameSite: 'strict',
-        });
+        setCookie('token', response.token);
     }
 
     const login = async (username: string, password: string) => {
         const response = await backendClient.login({ username, password });
 
-        setCookie('token', response.token, {
-            secure: true,
-            sameSite: 'strict',
-        });
+        setCookie('token', response.token);
     };
 
     const updateStep = async () => {
